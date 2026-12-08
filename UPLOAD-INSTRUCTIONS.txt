@@ -1,0 +1,14 @@
+SORA ANDROID — FIXED FOLDER STRUCTURE AND NEW LOGO
+
+Use GitHub Desktop to upload this project, NOT the browser's flat file picker.
+1. Install GitHub Desktop from https://desktop.github.com
+2. File > Clone repository > URL, enter https://github.com/Jonniesta/sora-android
+3. Repository > Show in Explorer.
+4. In the repository folder, remove only the files that were previously uploaded into the root (not the .git folder).
+5. Copy ALL the files and folders from this extracted package into that repository folder. Enable View > Show > Hidden items to include .github, or copy the entire extracted folder's contents using File Explorer.
+6. Back in GitHub Desktop, enter a summary like "Fix Android project structure and update Sora logo".
+7. Commit to main > Push origin.
+8. Open GitHub > Actions and run "Build Sora Android APK" if it hasn't started automatically.
+
+Expected .github/workflows/build-android.yml and app/src/main/... directories.
+This is Android source code, not an APK. Save a backup of Sora data before using the new app.
